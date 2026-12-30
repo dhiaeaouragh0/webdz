@@ -29,7 +29,7 @@ The dashboard also covers stock, delivery prices for each wilaya, promotions, ab
 ## How it is built
 
 ```mermaid
-flowchart LR
+flowchart TB
   C[Customer's phone] --> N[Nginx, HTTPS]
   V[Seller] --> N
   N --> S[Shops<br>Node.js]
